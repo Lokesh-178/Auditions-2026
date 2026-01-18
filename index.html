@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ISTE | Indian Society for Technical Education</title>
+<link rel="icon" href="Iste-removebg-preview.png" type="image/png">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#000066", // Deep Navy Blue from the logo
+              secondary: "#1E40AF",
+              "background-light": "#F0F7FF", // Updated to a light blue as requested
+              "background-dark": "#020617",
+            },
+            fontFamily: {
+              display: ["Outfit", "sans-serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              'xl': '1rem',
+              '2xl': '1.5rem',
+            },
+          },
+        },
+      };
+    </script>
+<style type="text/tailwindcss">
+      .hero-gradient {
+        background: radial-gradient(circle at top right, rgba(30, 64, 175, 0.15), transparent),
+                    radial-gradient(circle at bottom left, rgba(0, 0, 102, 0.08), transparent);
+      }
+      .dark .hero-gradient {
+        background: radial-gradient(circle at top right, rgba(30, 64, 175, 0.2), transparent),
+                    radial-gradient(circle at bottom left, rgba(0, 0, 102, 0.2), transparent);
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-sans selection:bg-primary selection:text-white">
+<nav class="fixed top-0 w-full z-50 bg-white/90 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3" href="#home">
+<img alt="ISTE Logo" class="h-12 w-12 object-contain rounded-full shadow-sm" src="ISTElogo_unstop.png"/>
+<div class="hidden md:block">
+<span class="text-xl font-display font-bold text-primary dark:text-white block leading-none">ISTE</span>
+<span class="text-[10px] uppercase tracking-wider text-slate-500 dark:text-slate-400 font-semibold">Indian Society for Technocal Education</span>
+</div>
+</a>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-primary dark:text-white font-bold hover:text-secondary transition-colors" href="#home">Home</a>
+<a class="text-primary dark:text-slate-300 font-bold hover:text-secondary dark:hover:text-white transition-colors" href="#about">About</a>
+<a class="text-primary dark:text-slate-300 font-bold hover:text-secondary dark:hover:text-white transition-colors" href="#domains">Domains</a>
+<a class="text-primary dark:text-slate-300 font-bold hover:text-secondary dark:hover:text-white transition-colors" href="#auditions">Auditions</a>
+<a class="text-primary dark:text-slate-300 font-bold hover:text-secondary dark:hover:text-white transition-colors" href="#gallery">Gallery</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors text-primary dark:text-slate-400" id="theme-toggle">
+<span class="material-symbols-outlined block dark:hidden">dark_mode</span>
+<span class="material-symbols-outlined hidden dark:block">light_mode</span>
+</button>
+<a class="bg-primary hover:bg-secondary text-white px-6 py-2.5 rounded-full font-bold text-sm transition-all shadow-lg shadow-primary/20" href="#auditions">
+                        Join Now
+                    </a>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<section class="relative min-h-[85vh] flex items-center overflow-hidden hero-gradient" id="home">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 border border-blue-100 dark:border-blue-800">
+<span class="flex h-2 w-2 rounded-full bg-blue-600"></span>
+<span class="text-xs font-bold text-blue-700 dark:text-blue-300 uppercase tracking-widest">Auditions Now Open</span>
+</div>
+<h1 class="text-5xl lg:text-7xl font-display font-extrabold text-slate-900 dark:text-white leading-[1.1]">
+                            About <span class="text-primary dark:text-blue-400">Us</span>
+</h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed">
+                            The <span class="font-display font-extrabold text-slate-900 dark:text-white leading-[1.1]">Indian Society for Technical Education</span> is a pan-India professional, non-profit organization dedicated to strengthening the nation's technical education ecosystem. Working in close association with the <span class="font-display font-extrabold text-slate-900 dark:text-white leading-[1.1]">All India Council for Technical Education(AICTE)</span> and international initiatives, ISTE is driven by its enduring mission of career development of teachers, personality development of students, and holistic advancement of technical education in India.
+
+
+                        </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-2 hover:bg-secondary hover:scale-[1.02] active:scale-[0.98] transition-all shadow-xl shadow-primary/30 group" href="#" id="auditions">
+                                Apply for Auditions
+                                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-primary dark:text-slate-200 px-8 py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-2 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all" href="#domains">
+                                Explore Domains
+                            </a>
+</div>
+<div class="flex items-center gap-6 pt-8 border-t border-slate-200 dark:border-slate-800">
+<div class="flex -space-x-3">
+<img alt="Member 1" class="h-10 w-10 rounded-full border-2 border-white dark:border-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC484r4kmNPiGIRpTY31dEhjcNPFtPcLpyFv7VJUl4Gep-XcuTx07CwIXwE3Yq5ipUJnCkUqOJJqELvw9_a2eGo8QahHOHkp3zfqLmW5AVbgeut8ndykzXqaRiqPs2py39_Trfh6HrIep1h3rBJMc-kmQsZYFYL-xSMmEcKE9pxjez_cZEeQM-d_u8vcR8j-uXz1EqLtZQE7V_NFoB6gL0g2bsv_nyW6XglU3zTlIWRpR_lZYHxnjxqv7ds87IeCNdoQdyccdzSymw4"/>
+<img alt="Member 2" class="h-10 w-10 rounded-full border-2 border-white dark:border-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARlHnN1h82lGLmlGsJb-sk0Y6E-DrNlYER5LKvRUwCZBZAXozCLExsVXFcLYQZTDF56tyEKWL26O9JB4Tcv9Ir7HQHpyQagVA3xaiNzeVZx1ECK7fLgTgjntNrQ74F2et7ruid7u9ZC9CAse0NhUS5xo_t8xzTuXisJerXa_snaLMjvFQE3Q5nWcKpKmrZzbhLV1y5EX9HVWCnSD5aQHHuV4_w-S0426m1eelqvKw4ARc-mP80sv6oAToo5Xajak04Ae5CkPI5wPHA"/>
+<img alt="Member 3" class="h-10 w-10 rounded-full border-2 border-white dark:border-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt-s9NUTKFWEdbfHMNdE6wCFK9VMr-WX2rqLuF99XGqr4ueYzNUtHS1UpTj4zAxamzxXdUqy3z0fhWj6VEX__nX7wajyJybk0R3rzcWisou9k3lHWEaTgU3WLsSeho7fCSmyCQEiaxOBA5IE3UckfAI2ePLul0Khwx8CbrzsMbq6-YDV25cuOarohMFfOmZLFZLNrFLdwdvb5T0QbgWWihbjcthLUCOSxr1XyglBkW0eQ2urjoOhhaA8of_OlCTSODaD8HKaGj8oiZ"/>
+<div class="h-10 w-10 rounded-full border-2 border-white dark:border-background-dark bg-slate-100 dark:bg-slate-700 flex items-center justify-center text-xs font-bold text-slate-500 dark:text-slate-400">+500</div>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Join us as a student member</p>
+</div>
+</div>
+<div class="relative hidden lg:block">
+<div class="absolute -inset-4 bg-primary/5 rounded-[2rem] blur-3xl"></div>
+<div class="relative bg-white dark:bg-slate-800 p-4 rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-700">
+<img alt="Engineers working" class="rounded-2xl w-full h-[500px] object-cover" style="object-fit: contain;" src="backg.jpg.jpg"/>
+<div class="absolute -bottom-6 -left-6 bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 max-w-[200px]">
+<span class="material-symbols-outlined text-4xl text-primary dark:text-blue-400 mb-2">military_tech</span>
+<h4 class="font-bold dark:text-white">Award Winning</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Oldest and one of the most significant student chapters in Eastern India.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white dark:bg-slate-900/50" id="about">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1">
+<div class="relative">
+<img alt="ISTE Team Meeting" class="rounded-3xl shadow-2xl relative z-10" src="GBM.jpeg"/>
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 rounded-full blur-2xl"></div>
+<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-secondary/10 rounded-full blur-2xl"></div>
+</div>
+</div>
+<div class="space-y-6 order-1 lg:order-2">
+<div class="space-y-2">
+<h2 class="text-primary dark:text-blue-400 font-bold tracking-wider uppercase text-sm">About ISTE</h2>
+<h3 class="text-4xl font-display font-extrabold text-slate-900 dark:text-white">A Legacy of Technical Innovation</h3>
+</div>
+<div class="space-y-4 text-slate-600 dark:text-slate-400 text-lg leading-relaxed">
+<p>
+                                
+ ISTE Students' Chapter NIT Durgapur stands as the oldest and one of the most significant student chapters in Eastern India. Renowned for its intellectual rigor and academic influence, it also commands the largest LinkedIn presence on campus, underscoring its reach, credibility, and leadership.
+                            </p>
+<p>
+                                Our club acts as a bridge between academic knowledge and industrial requirements. We focus on developing the overall personality of technical students by organizing various seminars, workshops, and competitions.
+                            </p>
+</div>
+<div class="grid grid-cols-2 gap-6 pt-6">
+<div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
+<span class="text-3xl font-bold text-primary dark:text-white block"> 560,000+</span>
+<span class="text-sm text-slate-500 dark:text-slate-400">Student members</span>
+</div>
+<div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
+<span class="text-3xl font-bold text-primary dark:text-white block">1,200+</span>
+<span class="text-sm text-slate-500 dark:text-slate-400">Student Chapters</span>
+</div>
+</div>
+<button class="flex items-center gap-2 text-primary dark:text-blue-400 font-bold hover:gap-3 transition-all group">
+                            Learn more about us
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-background-light dark:bg-background-dark" id="domains">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-display font-extrabold text-slate-900 dark:text-white mb-4">Our Domains</h2>
+<p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Explore various fields of technology and find your passion within our specialized wings.</p>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
+<div class="p-8 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-all group cursor-default">
+<div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/50 rounded-2xl flex items-center justify-center text-blue-600 dark:text-blue-400 mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">code</span>
+</div>
+<h4 class="text-xl font-bold mb-3 dark:text-white text-primary">Technical Wing</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6">From Web Development to AI/ML, we cover the cutting edge of modern software engineering.</p>
+<a class="inline-flex items-center text-sm font-bold text-primary dark:text-blue-400 hover:underline underline-offset-4" href="#">Explore Domain</a>
+</div>
+<div class="p-8 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-all group cursor-default">
+<div class="w-14 h-14 bg-indigo-100 dark:bg-indigo-900/50 rounded-2xl flex items-center justify-center text-indigo-600 dark:text-indigo-400 mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<h4 class="text-xl font-bold mb-3 dark:text-white text-primary">Management Wing</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6">Master the art of event coordination, public relations, and operational excellence.</p>
+<a class="inline-flex items-center text-sm font-bold text-primary dark:text-blue-400 hover:underline underline-offset-4" href="#">Explore Domain</a>
+</div>
+<div class="p-8 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-all group cursor-default">
+<div class="w-14 h-14 bg-purple-100 dark:bg-purple-900/50 rounded-2xl flex items-center justify-center text-purple-600 dark:text-purple-400 mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">brush</span>
+</div>
+<h4 class="text-xl font-bold mb-3 dark:text-white text-primary">Creative Wing</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6">Focus on UI/UX design, graphics, video editing, and technical content writing.</p>
+<a class="inline-flex items-center text-sm font-bold text-primary dark:text-blue-400 hover:underline underline-offset-4" href="#">Explore Domain</a>
+</div>
+
+</div>
+</section>
+<section class="py-24 bg-white dark:bg-slate-900/50" id="gallery">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-display font-extrabold text-slate-900 dark:text-white mb-4">Gallery</h2>
+<p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Glimpses into our vibrant community and past events.</p>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="aspect-square bg-slate-100 dark:bg-slate-800 rounded-3xl overflow-hidden shadow-lg border border-slate-200 dark:border-slate-700">
+<img alt="Event photo" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="mazeverse2.jpg"/>
+</div>
+<div class="aspect-square bg-slate-100 dark:bg-slate-800 rounded-3xl overflow-hidden shadow-lg border border-slate-200 dark:border-slate-700">
+<img alt="Event photo" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="campus_click.jpeg"/>
+</div>
+<div class="aspect-square bg-slate-100 dark:bg-slate-800 rounded-3xl overflow-hidden shadow-lg border border-slate-200 dark:border-slate-700">
+<img alt="Event photo" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="run_time_terror.jpg"/>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-primary text-white py-12">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-4">
+<div class="bg-white p-2 rounded-full h-12 w-12 flex items-center justify-center">
+<img alt="ISTE Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiwEG-JJZRft9QtZNIBmBkR_1UziWznestwSaiBrePTHZUkHlFTMvfDf23fRfvqHosIi6mYyfesTcsu4K-txgvpUa-q2cHmHadHqISZFEuDPeqybupja2cfvjaCGUd5gwfDnnD-y79TDB5BQ5_XxQlM08Yvx9B8733csBT0SMaoIn8x-pmhZ5Z-uST7Uplsky7gVY-qTwS9aZIQ1U2Y_obEflJdK83Gx7A48iINUqPvABd3mPpGOPC1c4OYWp51h1Kd5UaZjDEV84F"/>
+</div>
+<div>
+<h4 class="font-bold text-lg leading-tight">ISTE</h4>
+<p class="text-xs text-blue-200 uppercase tracking-widest">Students' Chapter NIT Durgapur</p>
+</div>
+</div>
+<div class="flex gap-8 text-sm font-medium text-blue-100">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-white transition-colors" href="#">Contact Us</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-blue-800/50 flex items-center justify-center hover:bg-blue-700 transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-blue-800/50 flex items-center justify-center hover:bg-blue-700 transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"></path><circle cx="4" cy="4" r="2"></circle></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-blue-800/50 flex items-center justify-center hover:bg-blue-700 transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+</a>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-blue-800 text-center text-sm text-blue-300">
+                © 2026 Indian Society for Technical Education. All rights reserved.
+            </div>
+</div>
+</footer>
+<script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        // Check for saved theme
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            html.classList.add('dark');
+        } else {
+            html.classList.remove('dark');
+        }
+        themeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            localStorage.theme = html.classList.contains('dark') ? 'dark' : 'light';
+        });
+    </script>
+
+</body></html>
